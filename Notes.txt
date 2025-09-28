@@ -1,0 +1,18 @@
+Maven command to trigger Cucumber framework (all test cases):mvn clean test -Dtest=AddPlaceAPIRunner
+
+Maven command to run using tagging: mvn clean test -Dtest=AddPlaceAPIRunner -Dcucumber.filter.tags="@deletePlace"
+
+Maven command to run all test cases: mvn clean test
+
+MAven command to run and generate cucumber report: mvn clean test -Dcucumber.options="--plugin json:target/jsonReports/cucumber.json"
+
+
+using tags: mvn clean test -Dcucumber.options="--plugin json:target/jsonReports/cucumber.json" -Dcucumber.filter.tags="@deletePlace" 
+
+
+jenkins maven goal: clean test -Dcucumber.options="--plugin json:target/jsonReports/cucumber.json" -Dcucumber.filter.tags="@"$tag""
+
+clean test -Dcucumber.options="--plugin json:target/jsonReports/cucumber.json" -Dcucumber.options="--plugin html:target/htmlReports/cucumber-html-report.html" -Dcucumber.filter.tags="@"$tag""
+
+ 
+ GraphQL explorer URL: https://rahulshettyacademy.com/gq/graphql
